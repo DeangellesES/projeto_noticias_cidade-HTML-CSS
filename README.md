@@ -21,7 +21,7 @@
 <ul>
   <li>Desenvolvido de forma muito simples utilizando apenas divs</li>
   <li>float e clear: both utilizado</li>
-  <li>funcinalidade de deixar selecionado com destque no background da página selecionada</li>
+  <li>funcinalidade de deixar selecionado com destaque no background da página selecionada</li>
   <li>:hover utilizado</li>
   <li>Navegação entre páginas utilizando links</li>
   <li>imagem no fundo com background</li>
