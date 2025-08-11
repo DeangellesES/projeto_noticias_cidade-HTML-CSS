@@ -24,4 +24,6 @@
   <li>funcinalidade de deixar selecionado com destque no background da página selecionada</li>
   <li>:hover utilizado</li>
   <li>Navegação entre páginas utilizando links</li>
+  <li>imagem no fundo com background</li>
+  <li>container para delimitação da página</li>
 </ul>
